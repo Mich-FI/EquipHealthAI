@@ -13,7 +13,7 @@ STATUS_COLORS = {
     "critical": "🔴",
 }
 
-st.set_page_config(page_title="Fleet Health", page_icon="🚚", layout="wide")
+st.set_page_config(page_title="Fleet Health", page_icon="", layout="wide")
 st.title("Fleet Health Dashboard")
 st.caption("Simulated fleet telemetry and maintenance status")
 
